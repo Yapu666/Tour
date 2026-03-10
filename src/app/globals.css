@@ -2,20 +2,48 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+* {
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.bg-blue {
+  background-color: #7fa2c4;
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+.text-blue {
+  color: #00d8fe;
+}
+
+.topBar ul li {
+  padding: 20px 0 20px 0;
+}
+
+.topBar ul li:hover {
+  color: #00d8fe;
+  border-bottom: 2px solid #00d8fe;
+}
+
+.btn {
+  background-color: #00d8fe;
+  color: azure;
+  border-radius: 6%;
+
+}
+
+.topBar {
+  border-bottom: 1px solid rgb(255, 255, 255);
+}
+
+.image-wrapper {
+  background: linear-gradient(rgba(135, 207, 235, 0.33), rgba(0, 0, 255, 0.388)), url("https://cdn.pixabay.com/photo/2018/09/21/13/00/mountains-3693081_1280.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  background-color: rgb(0, 0, 255);
+
+}
+
+.head-text {
+  margin: 300px auto;
 }
